@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_anova_fit_indices",
+  "source_file": "codes/ANOVA.sas",
+  "source_blob_sha": "49b45177e58f0a132d9f471a4c2b25da28659958",
+  "source_commit": "3a4daea0db738c986b245abe988328d1493269ae",
+  "notes": "Ten PROC GLM runs (four-way factorial ANOVA with /effectsize on fit indices) from ANOVA.sas; PROC IMPORT of final_SAS.csv replaced by an inline 96-row sample (2 rows per design cell); trailing unrelated fragment omitted."
+}

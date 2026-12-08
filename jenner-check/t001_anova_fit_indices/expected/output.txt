@@ -1,0 +1,2121 @@
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                               Dependent Variable: chisq                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47     1250244.321    26600.943     76.91    <.0001
+                       Error                  48       16602.758      345.891                    
+                       Corrected Total        95     1266847.079                                 
+
+                                                 Overall Noncentrality          
+
+                                        Min Var Unbiased Estimate  3417         
+                                        Low MSE Estimate           3268.4       
+                                        95% Confidence Limits      (2254,5173.5)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.99       
+                                         Omega-Square           0.97       
+                                         95% Confidence Limits  (0.96,0.98)
+
+                                       R-Square  Coeff Var  Root MSE  chisq Mean
+                                       --------  ---------  --------  ----------
+                                       0.986894   18.74505  18.59814    99.21629
+
+                    Source                          DF    Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   33192.9267   33192.9267     95.96    <.0001
+                    msize                            1  364724.7918  364724.7918   1054.45    <.0001
+                    mtype*msize                      1   39118.3969   39118.3969    113.09    <.0001
+                    mlevel                           2  270751.7911  135375.8955    391.38    <.0001
+                    mtype*mlevel                     2    4048.9564    2024.4782      5.85    0.0053
+                    msize*mlevel                     2   51156.8753   25578.4377     73.95    <.0001
+                    mtype*msize*mlevel               2    4267.5482    2133.7741      6.17    0.0041
+                    nsize                            3  231893.8700   77297.9567    223.48    <.0001
+                    mtype*nsize                      3    5699.1196    1899.7065      5.49    0.0025
+                    msize*nsize                      3   46091.2762   15363.7587     44.42    <.0001
+                    mtype*msize*nsize                3    3051.4544    1017.1515      2.94    0.0424
+                    mlevel*nsize                     6  159053.6809   26508.9468     76.64    <.0001
+                    mtype*mlevel*nsize               6    4395.0869     732.5145      2.12    0.0683
+                    msize*mlevel*nsize               6   30625.0891    5104.1815     14.76    <.0001
+                    mtype*msize*mlevel*nsize         6    2173.4577     362.2429      1.05    0.4071
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         91.0      87.0        49.0        157
+                          msize                         1010       966         660       1538
+                          mtype*msize                    107       103        59.6        182
+                          mlevel                         748       716         485       1146
+                          mtype*mlevel                  9.22      8.82        1.11       28.8
+                          msize*mlevel                   140       134        80.4        232
+                          mtype*msize*mlevel            9.82      9.40        1.34       29.9
+                          nsize                          639       612         412        984
+                          mtype*nsize                   12.8      12.2        2.25       35.6
+                          msize*nsize                    125       119        70.3        209
+                          mtype*msize*nsize             5.45      5.22        0.00       22.5
+                          mlevel*nsize                   435       416         275        677
+                          mtype*mlevel*nsize            6.18      5.91        0.00       25.6
+                          msize*mlevel*nsize            78.9      75.4        39.9        141
+                          mtype*msize*mlevel*nsize    0.0218    0.0209        0.00       13.7
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0262        0.0259      0.0000     0.1166
+                       msize                          0.2879        0.2875      0.1430     0.4178
+                       mtype*msize                    0.0309        0.0306      0.0000     0.1249
+                       mlevel                         0.2137        0.2131      0.0750     0.3393
+                       mtype*mlevel                   0.0032        0.0026      0.0000     0.0370
+                       msize*mlevel                   0.0404        0.0398      0.0000     0.1290
+                       mtype*msize*mlevel             0.0034        0.0028      0.0000     0.0382
+                       nsize                          0.1830        0.1822      0.0453     0.3000
+                       mtype*nsize                    0.0045        0.0037      0.0000     0.0207
+                       msize*nsize                    0.0364        0.0356      0.0000     0.1097
+                       mtype*msize*nsize              0.0024        0.0016      0.0000     0.0010
+                       mlevel*nsize                   0.1256        0.1239      0.0000     0.2072
+                       mtype*mlevel*nsize             0.0035        0.0018      0.0000     0.0000
+                       msize*mlevel*nsize             0.0242        0.0225      0.0000     0.0381
+                       mtype*msize*mlevel*nsize       0.0017        0.0001      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.6666        0.4973      0.3381     0.6208
+                       msize                         0.9565        0.9165      0.8730     0.9412
+                       mtype*msize                   0.7020        0.5387      0.3830     0.6549
+                       mlevel                        0.9422        0.8905      0.8348     0.9227
+                       mtype*mlevel                  0.1961        0.0918      0.0115     0.2308
+                       msize*mlevel                  0.7550        0.6031      0.4556     0.7070
+                       mtype*msize*mlevel            0.2045        0.0972      0.0137     0.2374
+                       nsize                         0.9332        0.8743      0.8111     0.9111
+                       mtype*nsize                   0.2555        0.1231      0.0229     0.2704
+                       msize*nsize                   0.7352        0.5757      0.4226     0.6856
+                       mtype*msize*nsize             0.1553        0.0572      0.0000     0.1898
+                       mlevel*nsize                  0.9055        0.8254      0.7409     0.8759
+                       mtype*mlevel*nsize            0.2093        0.0653      0.0000     0.2104
+                       msize*mlevel*nsize            0.6485        0.4623      0.2938     0.5950
+                       mtype*msize*mlevel*nsize      0.1158        0.0029      0.0000     0.1249
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   33192.9267   33192.9267     95.96    <.0001
+                    msize                            1  364724.7918  364724.7918   1054.45    <.0001
+                    mtype*msize                      1   39118.3969   39118.3969    113.09    <.0001
+                    mlevel                           2  270751.7911  135375.8955    391.38    <.0001
+                    mtype*mlevel                     2    4048.9564    2024.4782      5.85    0.0053
+                    msize*mlevel                     2   51156.8753   25578.4377     73.95    <.0001
+                    mtype*msize*mlevel               2    4267.5482    2133.7741      6.17    0.0041
+                    nsize                            3  231893.8700   77297.9567    223.48    <.0001
+                    mtype*nsize                      3    5699.1196    1899.7065      5.49    0.0025
+                    msize*nsize                      3   46091.2762   15363.7587     44.42    <.0001
+                    mtype*msize*nsize                3    3051.4544    1017.1515      2.94    0.0424
+                    mlevel*nsize                     6  159053.6809   26508.9468     76.64    <.0001
+                    mtype*mlevel*nsize               6    4395.0869     732.5145      2.12    0.0683
+                    msize*mlevel*nsize               6   30625.0891    5104.1815     14.76    <.0001
+                    mtype*msize*mlevel*nsize         6    2173.4577     362.2429      1.05    0.4071
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         91.0      87.0        49.0        157
+                          msize                         1010       966         660       1538
+                          mtype*msize                    107       103        59.6        182
+                          mlevel                         748       716         485       1146
+                          mtype*mlevel                  9.22      8.82        1.11       28.8
+                          msize*mlevel                   140       134        80.4        232
+                          mtype*msize*mlevel            9.82      9.40        1.34       29.9
+                          nsize                          639       612         412        984
+                          mtype*nsize                   12.8      12.2        2.25       35.6
+                          msize*nsize                    125       119        70.3        209
+                          mtype*msize*nsize             5.45      5.22        0.00       22.5
+                          mlevel*nsize                   435       416         275        677
+                          mtype*mlevel*nsize            6.18      5.91        0.00       25.6
+                          msize*mlevel*nsize            78.9      75.4        39.9        141
+                          mtype*msize*mlevel*nsize    0.0218    0.0209        0.00       13.7
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0262        0.0259      0.0000     0.1166
+                       msize                          0.2879        0.2875      0.1430     0.4178
+                       mtype*msize                    0.0309        0.0306      0.0000     0.1249
+                       mlevel                         0.2137        0.2131      0.0750     0.3393
+                       mtype*mlevel                   0.0032        0.0026      0.0000     0.0370
+                       msize*mlevel                   0.0404        0.0398      0.0000     0.1290
+                       mtype*msize*mlevel             0.0034        0.0028      0.0000     0.0382
+                       nsize                          0.1830        0.1822      0.0453     0.3000
+                       mtype*nsize                    0.0045        0.0037      0.0000     0.0207
+                       msize*nsize                    0.0364        0.0356      0.0000     0.1097
+                       mtype*msize*nsize              0.0024        0.0016      0.0000     0.0010
+                       mlevel*nsize                   0.1256        0.1239      0.0000     0.2072
+                       mtype*mlevel*nsize             0.0035        0.0018      0.0000     0.0000
+                       msize*mlevel*nsize             0.0242        0.0225      0.0000     0.0381
+                       mtype*msize*mlevel*nsize       0.0017        0.0001      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.6666        0.4973      0.3381     0.6208
+                       msize                         0.9565        0.9165      0.8730     0.9412
+                       mtype*msize                   0.7020        0.5387      0.3830     0.6549
+                       mlevel                        0.9422        0.8905      0.8348     0.9227
+                       mtype*mlevel                  0.1961        0.0918      0.0115     0.2308
+                       msize*mlevel                  0.7550        0.6031      0.4556     0.7070
+                       mtype*msize*mlevel            0.2045        0.0972      0.0137     0.2374
+                       nsize                         0.9332        0.8743      0.8111     0.9111
+                       mtype*nsize                   0.2555        0.1231      0.0229     0.2704
+                       msize*nsize                   0.7352        0.5757      0.4226     0.6856
+                       mtype*msize*nsize             0.1553        0.0572      0.0000     0.1898
+                       mlevel*nsize                  0.9055        0.8254      0.7409     0.8759
+                       mtype*mlevel*nsize            0.2093        0.0653      0.0000     0.2104
+                       msize*mlevel*nsize            0.6485        0.4623      0.2938     0.5950
+                       mtype*msize*mlevel*nsize      0.1158        0.0029      0.0000     0.1249
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                                Dependent Variable: rmr                          
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47     401.1357197    8.5348025    123.02    <.0001
+                       Error                  48       3.3302362    0.0693799                    
+                       Corrected Total        95     404.4659559                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  5493.8         
+                                       Low MSE Estimate           5255           
+                                       95% Confidence Limits      (3642.4,8289.8)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.99       
+                                         Omega-Square           0.98       
+                                         95% Confidence Limits  (0.97,0.99)
+
+                                        R-Square  Coeff Var  Root MSE  rmr Mean
+                                        --------  ---------  --------  --------
+                                        0.991766   21.21101  0.263401  1.241811
+
+                    Source                          DF    Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1  134.1869335  134.1869335   1934.09    <.0001
+                    msize                            1  101.5320490  101.5320490   1463.42    <.0001
+                    mtype*msize                      1  101.1465430  101.1465430   1457.86    <.0001
+                    mlevel                           2   16.7062160    8.3531080    120.40    <.0001
+                    mtype*mlevel                     2   14.1176832    7.0588416    101.74    <.0001
+                    msize*mlevel                     2    8.2004448    4.1002224     59.10    <.0001
+                    mtype*msize*mlevel               2    9.1989273    4.5994636     66.29    <.0001
+                    nsize                            3    3.6106630    1.2035543     17.35    <.0001
+                    mtype*nsize                      3    3.5330888    1.1776963     16.97    <.0001
+                    msize*nsize                      3    3.1727044    1.0575681     15.24    <.0001
+                    mtype*msize*nsize                3    2.9173337    0.9724446     14.02    <.0001
+                    mlevel*nsize                     6    0.7315651    0.1219275      1.76    0.1282
+                    mtype*mlevel*nsize               6    0.6501063    0.1083510      1.56    0.1789
+                    msize*mlevel*nsize               6    0.7154842    0.1192474      1.72    0.1370
+                    mtype*msize*mlevel*nsize         6    0.7159774    0.1193296      1.72    0.1367
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         1853      1772        1223       2803
+                          msize                         1401      1341         922       2126
+                          mtype*msize                   1396      1335         918       2118
+                          mlevel                         229       219         139        366
+                          mtype*mlevel                   193       185         115        312
+                          msize*mlevel                   111       106        61.8        189
+                          mtype*msize*mlevel             125       120        70.8        209
+                          nsize                         46.9      44.8        20.9       90.4
+                          mtype*nsize                   45.8      43.8        20.3       88.7
+                          msize*nsize                   40.8      39.0        17.3       80.9
+                          mtype*msize*nsize             37.3      35.7        15.2       75.4
+                          mlevel*nsize                  4.10      3.93        0.00       21.8
+                          mtype*mlevel*nsize            2.98      2.85        0.00       19.6
+                          msize*mlevel*nsize            3.88      3.71        0.00       21.4
+                          mtype*msize*mlevel*nsize      3.89      3.72        0.00       21.4
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.3318        0.3315      0.1824     0.4580
+                       msize                          0.2510        0.2508      0.1122     0.3829
+                       mtype*msize                    0.2501        0.2499      0.1114     0.3820
+                       mlevel                         0.0413        0.0410      0.0000     0.1305
+                       mtype*mlevel                   0.0349        0.0346      0.0000     0.1196
+                       msize*mlevel                   0.0203        0.0199      0.0000     0.0915
+                       mtype*msize*mlevel             0.0227        0.0224      0.0000     0.0967
+                       nsize                          0.0089        0.0084      0.0000     0.0434
+                       mtype*nsize                    0.0087        0.0082      0.0000     0.0427
+                       msize*nsize                    0.0078        0.0073      0.0000     0.0389
+                       mtype*msize*nsize              0.0072        0.0067      0.0000     0.0361
+                       mlevel*nsize                   0.0018        0.0008      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0016        0.0006      0.0000     0.0000
+                       msize*mlevel*nsize             0.0018        0.0007      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0018        0.0007      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.9758        0.9527      0.9272     0.9669
+                       msize                         0.9682        0.9384      0.9057     0.9568
+                       mtype*msize                   0.9681        0.9382      0.9053     0.9566
+                       mlevel                        0.8338        0.7133      0.5914     0.7922
+                       mtype*mlevel                  0.8091        0.6773      0.5458     0.7647
+                       msize*mlevel                  0.7112        0.5476      0.3918     0.6626
+                       mtype*msize*mlevel            0.7342        0.5763      0.4244     0.6857
+                       nsize                         0.5202        0.3381      0.1788     0.4849
+                       mtype*nsize                   0.5148        0.3330      0.1742     0.4802
+                       msize*nsize                   0.4879        0.3080      0.1526     0.4574
+                       mtype*msize*nsize             0.4670        0.2891      0.1368     0.4398
+                       mlevel*nsize                  0.1801        0.0452      0.0000     0.1849
+                       mtype*mlevel*nsize            0.1633        0.0339      0.0000     0.1698
+                       msize*mlevel*nsize            0.1768        0.0430      0.0000     0.1820
+                       mtype*msize*mlevel*nsize      0.1769        0.0431      0.0000     0.1821
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1  134.1869335  134.1869335   1934.09    <.0001
+                    msize                            1  101.5320490  101.5320490   1463.42    <.0001
+                    mtype*msize                      1  101.1465430  101.1465430   1457.86    <.0001
+                    mlevel                           2   16.7062160    8.3531080    120.40    <.0001
+                    mtype*mlevel                     2   14.1176832    7.0588416    101.74    <.0001
+                    msize*mlevel                     2    8.2004448    4.1002224     59.10    <.0001
+                    mtype*msize*mlevel               2    9.1989273    4.5994636     66.29    <.0001
+                    nsize                            3    3.6106630    1.2035543     17.35    <.0001
+                    mtype*nsize                      3    3.5330888    1.1776963     16.97    <.0001
+                    msize*nsize                      3    3.1727044    1.0575681     15.24    <.0001
+                    mtype*msize*nsize                3    2.9173337    0.9724446     14.02    <.0001
+                    mlevel*nsize                     6    0.7315651    0.1219275      1.76    0.1282
+                    mtype*mlevel*nsize               6    0.6501063    0.1083510      1.56    0.1789
+                    msize*mlevel*nsize               6    0.7154842    0.1192474      1.72    0.1370
+                    mtype*msize*mlevel*nsize         6    0.7159774    0.1193296      1.72    0.1367
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         1853      1772        1223       2803
+                          msize                         1401      1341         922       2126
+                          mtype*msize                   1396      1335         918       2118
+                          mlevel                         229       219         139        366
+                          mtype*mlevel                   193       185         115        312
+                          msize*mlevel                   111       106        61.8        189
+                          mtype*msize*mlevel             125       120        70.8        209
+                          nsize                         46.9      44.8        20.9       90.4
+                          mtype*nsize                   45.8      43.8        20.3       88.7
+                          msize*nsize                   40.8      39.0        17.3       80.9
+                          mtype*msize*nsize             37.3      35.7        15.2       75.4
+                          mlevel*nsize                  4.10      3.93        0.00       21.8
+                          mtype*mlevel*nsize            2.98      2.85        0.00       19.6
+                          msize*mlevel*nsize            3.88      3.71        0.00       21.4
+                          mtype*msize*mlevel*nsize      3.89      3.72        0.00       21.4
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.3318        0.3315      0.1824     0.4580
+                       msize                          0.2510        0.2508      0.1122     0.3829
+                       mtype*msize                    0.2501        0.2499      0.1114     0.3820
+                       mlevel                         0.0413        0.0410      0.0000     0.1305
+                       mtype*mlevel                   0.0349        0.0346      0.0000     0.1196
+                       msize*mlevel                   0.0203        0.0199      0.0000     0.0915
+                       mtype*msize*mlevel             0.0227        0.0224      0.0000     0.0967
+                       nsize                          0.0089        0.0084      0.0000     0.0434
+                       mtype*nsize                    0.0087        0.0082      0.0000     0.0427
+                       msize*nsize                    0.0078        0.0073      0.0000     0.0389
+                       mtype*msize*nsize              0.0072        0.0067      0.0000     0.0361
+                       mlevel*nsize                   0.0018        0.0008      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0016        0.0006      0.0000     0.0000
+                       msize*mlevel*nsize             0.0018        0.0007      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0018        0.0007      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.9758        0.9527      0.9272     0.9669
+                       msize                         0.9682        0.9384      0.9057     0.9568
+                       mtype*msize                   0.9681        0.9382      0.9053     0.9566
+                       mlevel                        0.8338        0.7133      0.5914     0.7922
+                       mtype*mlevel                  0.8091        0.6773      0.5458     0.7647
+                       msize*mlevel                  0.7112        0.5476      0.3918     0.6626
+                       mtype*msize*mlevel            0.7342        0.5763      0.4244     0.6857
+                       nsize                         0.5202        0.3381      0.1788     0.4849
+                       mtype*nsize                   0.5148        0.3330      0.1742     0.4802
+                       msize*nsize                   0.4879        0.3080      0.1526     0.4574
+                       mtype*msize*nsize             0.4670        0.2891      0.1368     0.4398
+                       mlevel*nsize                  0.1801        0.0452      0.0000     0.1849
+                       mtype*mlevel*nsize            0.1633        0.0339      0.0000     0.1698
+                       msize*mlevel*nsize            0.1768        0.0430      0.0000     0.1820
+                       mtype*msize*mlevel*nsize      0.1769        0.0431      0.0000     0.1821
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                                Dependent Variable: srmr                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.08328091   0.00177193     18.14    <.0001
+                       Error                  48      0.00468952   0.00009770                    
+                       Corrected Total        95      0.08797044                                 
+
+                                                 Overall Noncentrality          
+
+                                        Min Var Unbiased Estimate  769.91       
+                                        Low MSE Estimate           736.44       
+                                        95% Confidence Limits      (485.14,1201)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.95       
+                                         Omega-Square           0.89       
+                                         95% Confidence Limits  (0.83,0.93)
+
+                                        R-Square  Coeff Var  Root MSE  srmr Mean
+                                        --------  ---------  --------  ---------
+                                        0.946692   23.76056  0.009884   0.041599
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.00919187   0.00919187     94.08    <.0001
+                    msize                            1  0.00116704   0.00116704     11.95    0.0012
+                    mtype*msize                      1  0.00108188   0.00108188     11.07    0.0017
+                    mlevel                           2  0.04342051   0.02171026    222.22    <.0001
+                    mtype*mlevel                     2  0.00655276   0.00327638     33.54    <.0001
+                    msize*mlevel                     2  0.01257374   0.00628687     64.35    <.0001
+                    mtype*msize*mlevel               2  0.00505802   0.00252901     25.89    <.0001
+                    nsize                            3  0.00052866   0.00017622      1.80    0.1591
+                    mtype*nsize                      3  0.00004008   0.00001336      0.14    0.9376
+                    msize*nsize                      3  0.00098176   0.00032725      3.35    0.0265
+                    mtype*msize*nsize                3  0.00089360   0.00029787      3.05    0.0375
+                    mlevel*nsize                     6  0.00076462   0.00012744      1.30    0.2734
+                    mtype*mlevel*nsize               6  0.00059841   0.00009974      1.02    0.4233
+                    msize*mlevel*nsize               6  0.00009500   0.00001583      0.16    0.9855
+                    mtype*msize*mlevel*nsize         6  0.00033295   0.00005549      0.57    0.7537
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         89.2      85.3        47.9        154
+                          msize                         10.4      9.99        1.86       30.4
+                          mtype*msize                   9.61      9.19        1.54       29.0
+                          mlevel                         424       405         269        659
+                          mtype*mlevel                  62.3      59.6        30.6        114
+                          msize*mlevel                   121       116        68.4        204
+                          mtype*msize*mlevel            47.6      45.5        21.6       91.1
+                          nsize                         2.19      2.09        0.00       16.0
+                          mtype*nsize                  -2.61     -2.49        0.00       2.00
+                          msize*nsize                   6.63      6.34        0.00       24.7
+                          mtype*msize*nsize             5.77      5.51        0.00       23.1
+                          mlevel*nsize                  1.50      1.44        0.00       16.7
+                          mtype*mlevel*nsize          -0.130    -0.124        0.00       13.4
+                          msize*mlevel*nsize           -5.07     -4.85        0.00       0.00
+                          mtype*msize*mlevel*nsize     -2.73     -2.62        0.00       7.29
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.1045        0.1033      0.0170     0.2277
+                       msize                          0.0133        0.0121      0.0000     0.0903
+                       mtype*msize                    0.0123        0.0112      0.0000     0.0881
+                       mlevel                         0.4936        0.4908      0.3411     0.5938
+                       mtype*mlevel                   0.0745        0.0722      0.0000     0.1798
+                       msize*mlevel                   0.1429        0.1406      0.0289     0.2638
+                       mtype*msize*mlevel             0.0575        0.0552      0.0000     0.1557
+                       nsize                          0.0060        0.0027      0.0000     0.0300
+                       mtype*nsize                    0.0005       -0.0029      0.0000     0.0000
+                       msize*nsize                    0.0112        0.0078      0.0000     0.0516
+                       mtype*msize*nsize              0.0102        0.0068      0.0000     0.0481
+                       mlevel*nsize                   0.0087        0.0020      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0068        0.0001      0.0000     0.0000
+                       msize*mlevel*nsize             0.0011       -0.0056      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0038       -0.0029      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.6622        0.4923      0.3328     0.6167
+                       msize                         0.1993        0.1023      0.0190     0.2408
+                       mtype*msize                   0.1875        0.0950      0.0158     0.2318
+                       mlevel                        0.9025        0.8217      0.7367     0.8729
+                       mtype*mlevel                  0.5829        0.4040      0.2418     0.5423
+                       msize*mlevel                  0.7284        0.5689      0.4159     0.6798
+                       mtype*msize*mlevel            0.5189        0.3414      0.1837     0.4868
+                       nsize                         0.1013        0.0245      0.0000     0.1431
+                       mtype*nsize                   0.0085       -0.0277      0.0000     0.0204
+                       msize*nsize                   0.1731        0.0684      0.0000     0.2045
+                       mtype*msize*nsize             0.1601        0.0602      0.0000     0.1938
+                       mlevel*nsize                  0.1402        0.0187      0.0000     0.1485
+                       mtype*mlevel*nsize            0.1132        0.0013      0.0000     0.1223
+                       msize*mlevel*nsize            0.0199       -0.0553      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0663       -0.0277      0.0000     0.0706
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.00919187   0.00919187     94.08    <.0001
+                    msize                            1   0.00116704   0.00116704     11.95    0.0012
+                    mtype*msize                      1   0.00108188   0.00108188     11.07    0.0017
+                    mlevel                           2   0.04342051   0.02171026    222.22    <.0001
+                    mtype*mlevel                     2   0.00655276   0.00327638     33.54    <.0001
+                    msize*mlevel                     2   0.01257374   0.00628687     64.35    <.0001
+                    mtype*msize*mlevel               2   0.00505802   0.00252901     25.89    <.0001
+                    nsize                            3   0.00052866   0.00017622      1.80    0.1591
+                    mtype*nsize                      3   0.00004008   0.00001336      0.14    0.9376
+                    msize*nsize                      3   0.00098176   0.00032725      3.35    0.0265
+                    mtype*msize*nsize                3   0.00089360   0.00029787      3.05    0.0375
+                    mlevel*nsize                     6   0.00076462   0.00012744      1.30    0.2734
+                    mtype*mlevel*nsize               6   0.00059841   0.00009974      1.02    0.4233
+                    msize*mlevel*nsize               6   0.00009500   0.00001583      0.16    0.9855
+                    mtype*msize*mlevel*nsize         6   0.00033295   0.00005549      0.57    0.7537
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         89.2      85.3        47.9        154
+                          msize                         10.4      9.99        1.86       30.4
+                          mtype*msize                   9.61      9.19        1.54       29.0
+                          mlevel                         424       405         269        659
+                          mtype*mlevel                  62.3      59.6        30.6        114
+                          msize*mlevel                   121       116        68.4        204
+                          mtype*msize*mlevel            47.6      45.5        21.6       91.1
+                          nsize                         2.19      2.09        0.00       16.0
+                          mtype*nsize                  -2.61     -2.49        0.00       2.00
+                          msize*nsize                   6.63      6.34        0.00       24.7
+                          mtype*msize*nsize             5.77      5.51        0.00       23.1
+                          mlevel*nsize                  1.50      1.44        0.00       16.7
+                          mtype*mlevel*nsize          -0.130    -0.124        0.00       13.4
+                          msize*mlevel*nsize           -5.07     -4.85        0.00       0.00
+                          mtype*msize*mlevel*nsize     -2.73     -2.62        0.00       7.29
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.1045        0.1033      0.0170     0.2277
+                       msize                          0.0133        0.0121      0.0000     0.0903
+                       mtype*msize                    0.0123        0.0112      0.0000     0.0881
+                       mlevel                         0.4936        0.4908      0.3411     0.5938
+                       mtype*mlevel                   0.0745        0.0722      0.0000     0.1798
+                       msize*mlevel                   0.1429        0.1406      0.0289     0.2638
+                       mtype*msize*mlevel             0.0575        0.0552      0.0000     0.1557
+                       nsize                          0.0060        0.0027      0.0000     0.0300
+                       mtype*nsize                    0.0005       -0.0029      0.0000     0.0000
+                       msize*nsize                    0.0112        0.0078      0.0000     0.0516
+                       mtype*msize*nsize              0.0102        0.0068      0.0000     0.0481
+                       mlevel*nsize                   0.0087        0.0020      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0068        0.0001      0.0000     0.0000
+                       msize*mlevel*nsize             0.0011       -0.0056      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0038       -0.0029      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.6622        0.4923      0.3328     0.6167
+                       msize                         0.1993        0.1023      0.0190     0.2408
+                       mtype*msize                   0.1875        0.0950      0.0158     0.2318
+                       mlevel                        0.9025        0.8217      0.7367     0.8729
+                       mtype*mlevel                  0.5829        0.4040      0.2418     0.5423
+                       msize*mlevel                  0.7284        0.5689      0.4159     0.6798
+                       mtype*msize*mlevel            0.5189        0.3414      0.1837     0.4868
+                       nsize                         0.1013        0.0245      0.0000     0.1431
+                       mtype*nsize                   0.0085       -0.0277      0.0000     0.0204
+                       msize*nsize                   0.1731        0.0684      0.0000     0.2045
+                       mtype*msize*nsize             0.1601        0.0602      0.0000     0.1938
+                       mlevel*nsize                  0.1402        0.0187      0.0000     0.1485
+                       mtype*mlevel*nsize            0.1132        0.0013      0.0000     0.1223
+                       msize*mlevel*nsize            0.0199       -0.0553      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0663       -0.0277      0.0000     0.0706
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     4
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                                Dependent Variable: gfi                          
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.12327248   0.00262282     14.04    <.0001
+                       Error                  48      0.00896751   0.00018682                    
+                       Corrected Total        95      0.13223998                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  585.34         
+                                       Low MSE Estimate           559.89         
+                                       95% Confidence Limits      (362.07,923.78)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.93       
+                                         Omega-Square           0.86       
+                                         95% Confidence Limits  (0.79,0.91)
+
+                                        R-Square  Coeff Var  Root MSE  gfi Mean
+                                        --------  ---------  --------  --------
+                                        0.932188   1.437804  0.013668  0.950639
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.00322262   0.00322262     17.25    0.0001
+                    msize                            1  0.02727517   0.02727517    145.99    <.0001
+                    mtype*msize                      1  0.00189322   0.00189322     10.13    0.0026
+                    mlevel                           2  0.04767595   0.02383797    127.60    <.0001
+                    mtype*mlevel                     2  0.00023360   0.00011680      0.63    0.5395
+                    msize*mlevel                     2  0.00028407   0.00014203      0.76    0.4731
+                    mtype*msize*mlevel               2  0.00003052   0.00001526      0.08    0.9217
+                    nsize                            3  0.02100030   0.00700010     37.47    <.0001
+                    mtype*nsize                      3  0.00021867   0.00007289      0.39    0.7606
+                    msize*nsize                      3  0.01691263   0.00563754     30.18    <.0001
+                    mtype*msize*nsize                3  0.00350683   0.00116894      6.26    0.0011
+                    mlevel*nsize                     6  0.00015401   0.00002567      0.14    0.9906
+                    mtype*mlevel*nsize               6  0.00049037   0.00008173      0.44    0.8501
+                    msize*mlevel*nsize               6  0.00017487   0.00002915      0.16    0.9869
+                    mtype*msize*mlevel*nsize         6  0.00019967   0.00003328      0.18    0.9815
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         15.5      14.9        4.03       39.2
+                          msize                          139       133        80.1        230
+                          mtype*msize                   8.71      8.33        1.23       27.3
+                          mlevel                         243       232         148        387
+                          mtype*mlevel                -0.802    -0.767        0.00       7.80
+                          msize*mlevel                -0.543    -0.519        0.00       8.61
+                          mtype*msize*mlevel           -1.84     -1.76        0.00       2.38
+                          nsize                          105       100        57.3        179
+                          mtype*nsize                  -1.88     -1.80        0.00       5.73
+                          msize*nsize                   83.8      80.1        43.9        147
+                          mtype*msize*nsize             15.0      14.3        3.23       39.3
+                          mlevel*nsize                 -5.21     -4.98        0.00       0.00
+                          mtype*mlevel*nsize           -3.48     -3.33        0.00       5.18
+                          msize*mlevel*nsize           -5.10     -4.88        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.98     -4.76        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0244        0.0229      0.0000     0.1132
+                       msize                          0.2063        0.2046      0.0779     0.3388
+                       mtype*msize                    0.0143        0.0129      0.0000     0.0927
+                       mlevel                         0.3605        0.3572      0.2014     0.4785
+                       mtype*mlevel                   0.0018       -0.0011      0.0000     0.0244
+                       msize*mlevel                   0.0021       -0.0007      0.0000     0.0285
+                       mtype*msize*mlevel             0.0002       -0.0026      0.0000     0.0000
+                       nsize                          0.1588        0.1543      0.0302     0.2734
+                       mtype*nsize                    0.0017       -0.0026      0.0000     0.0000
+                       msize*nsize                    0.1279        0.1235      0.0135     0.2379
+                       mtype*msize*nsize              0.0265        0.0222      0.0000     0.0906
+                       mlevel*nsize                   0.0012       -0.0073      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0037       -0.0048      0.0000     0.0000
+                       msize*mlevel*nsize             0.0013       -0.0071      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0015       -0.0070      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.2644        0.1448      0.0403     0.2901
+                       msize                         0.7526        0.6017      0.4549     0.7054
+                       mtype*msize                   0.1743        0.0869      0.0126     0.2217
+                       mlevel                        0.8417        0.7251      0.6067     0.8011
+                       mtype*mlevel                  0.0254       -0.0079      0.0000     0.0752
+                       msize*mlevel                  0.0307       -0.0050      0.0000     0.0823
+                       mtype*msize*mlevel            0.0034       -0.0195      0.0000     0.0242
+                       nsize                         0.7008        0.5326      0.3739     0.6510
+                       mtype*nsize                   0.0238       -0.0194      0.0000     0.0564
+                       msize*nsize                   0.6535        0.4769      0.3137     0.6051
+                       mtype*msize*nsize             0.2811        0.1411      0.0326     0.2905
+                       mlevel*nsize                  0.0169       -0.0570      0.0000     0.0000
+                       mtype*mlevel*nsize            0.0518       -0.0364      0.0000     0.0512
+                       msize*mlevel*nsize            0.0191       -0.0557      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0218       -0.0541      0.0000     0.0000
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.00322262   0.00322262     17.25    0.0001
+                    msize                            1   0.02727517   0.02727517    145.99    <.0001
+                    mtype*msize                      1   0.00189322   0.00189322     10.13    0.0026
+                    mlevel                           2   0.04767595   0.02383797    127.60    <.0001
+                    mtype*mlevel                     2   0.00023360   0.00011680      0.63    0.5395
+                    msize*mlevel                     2   0.00028407   0.00014203      0.76    0.4731
+                    mtype*msize*mlevel               2   0.00003052   0.00001526      0.08    0.9217
+                    nsize                            3   0.02100030   0.00700010     37.47    <.0001
+                    mtype*nsize                      3   0.00021867   0.00007289      0.39    0.7606
+                    msize*nsize                      3   0.01691263   0.00563754     30.18    <.0001
+                    mtype*msize*nsize                3   0.00350683   0.00116894      6.26    0.0011
+                    mlevel*nsize                     6   0.00015401   0.00002567      0.14    0.9906
+                    mtype*mlevel*nsize               6   0.00049037   0.00008173      0.44    0.8501
+                    msize*mlevel*nsize               6   0.00017487   0.00002915      0.16    0.9869
+                    mtype*msize*mlevel*nsize         6   0.00019967   0.00003328      0.18    0.9815
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         15.5      14.9        4.03       39.2
+                          msize                          139       133        80.1        230
+                          mtype*msize                   8.71      8.33        1.23       27.3
+                          mlevel                         243       232         148        387
+                          mtype*mlevel                -0.802    -0.767        0.00       7.80
+                          msize*mlevel                -0.543    -0.519        0.00       8.61
+                          mtype*msize*mlevel           -1.84     -1.76        0.00       2.38
+                          nsize                          105       100        57.3        179
+                          mtype*nsize                  -1.88     -1.80        0.00       5.73
+                          msize*nsize                   83.8      80.1        43.9        147
+                          mtype*msize*nsize             15.0      14.3        3.23       39.3
+                          mlevel*nsize                 -5.21     -4.98        0.00       0.00
+                          mtype*mlevel*nsize           -3.48     -3.33        0.00       5.18
+                          msize*mlevel*nsize           -5.10     -4.88        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.98     -4.76        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0244        0.0229      0.0000     0.1132
+                       msize                          0.2063        0.2046      0.0779     0.3388
+                       mtype*msize                    0.0143        0.0129      0.0000     0.0927
+                       mlevel                         0.3605        0.3572      0.2014     0.4785
+                       mtype*mlevel                   0.0018       -0.0011      0.0000     0.0244
+                       msize*mlevel                   0.0021       -0.0007      0.0000     0.0285
+                       mtype*msize*mlevel             0.0002       -0.0026      0.0000     0.0000
+                       nsize                          0.1588        0.1543      0.0302     0.2734
+                       mtype*nsize                    0.0017       -0.0026      0.0000     0.0000
+                       msize*nsize                    0.1279        0.1235      0.0135     0.2379
+                       mtype*msize*nsize              0.0265        0.0222      0.0000     0.0906
+                       mlevel*nsize                   0.0012       -0.0073      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0037       -0.0048      0.0000     0.0000
+                       msize*mlevel*nsize             0.0013       -0.0071      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0015       -0.0070      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.2644        0.1448      0.0403     0.2901
+                       msize                         0.7526        0.6017      0.4549     0.7054
+                       mtype*msize                   0.1743        0.0869      0.0126     0.2217
+                       mlevel                        0.8417        0.7251      0.6067     0.8011
+                       mtype*mlevel                  0.0254       -0.0079      0.0000     0.0752
+                       msize*mlevel                  0.0307       -0.0050      0.0000     0.0823
+                       mtype*msize*mlevel            0.0034       -0.0195      0.0000     0.0242
+                       nsize                         0.7008        0.5326      0.3739     0.6510
+                       mtype*nsize                   0.0238       -0.0194      0.0000     0.0564
+                       msize*nsize                   0.6535        0.4769      0.3137     0.6051
+                       mtype*msize*nsize             0.2811        0.1411      0.0326     0.2905
+                       mlevel*nsize                  0.0169       -0.0570      0.0000     0.0000
+                       mtype*mlevel*nsize            0.0518       -0.0364      0.0000     0.0512
+                       msize*mlevel*nsize            0.0191       -0.0557      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0218       -0.0541      0.0000     0.0000
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     5
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                                Dependent Variable: agfi                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.44143836   0.00939231      5.97    <.0001
+                       Error                  48      0.07556139   0.00157420                    
+                       Corrected Total        95      0.51699975                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  221.74         
+                                       Low MSE Estimate           212.1          
+                                       95% Confidence Limits      (120.75,376.92)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.85       
+                                         Omega-Square           0.71       
+                                         95% Confidence Limits  (0.56,0.80)
+
+                                        R-Square  Coeff Var  Root MSE  agfi Mean
+                                        --------  ---------  --------  ---------
+                                        0.853846   4.453575  0.039676   0.890883
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.01529024   0.01529024      9.71    0.0031
+                    msize                            1  0.00937300   0.00937300      5.95    0.0184
+                    mtype*msize                      1  0.00170072   0.00170072      1.08    0.3038
+                    mlevel                           2  0.24637511   0.12318755     78.25    <.0001
+                    mtype*mlevel                     2  0.00500704   0.00250352      1.59    0.2144
+                    msize*mlevel                     2  0.04607315   0.02303657     14.63    <.0001
+                    mtype*msize*mlevel               2  0.00519046   0.00259523      1.65    0.2030
+                    nsize                            3  0.05386333   0.01795444     11.41    <.0001
+                    mtype*nsize                      3  0.00236036   0.00078679      0.50    0.6842
+                    msize*nsize                      3  0.03258574   0.01086191      6.90    0.0006
+                    mtype*msize*nsize                3  0.01506016   0.00502005      3.19    0.0319
+                    mlevel*nsize                     6  0.00155038   0.00025840      0.16    0.9850
+                    mtype*mlevel*nsize               6  0.00311579   0.00051930      0.33    0.9179
+                    msize*mlevel*nsize               6  0.00133193   0.00022199      0.14    0.9900
+                    mtype*msize*mlevel*nsize         6  0.00256096   0.00042683      0.27    0.9478
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         8.31      7.95        1.09       26.6
+                          msize                         4.71      4.50       0.116       19.8
+                          mtype*msize                 0.0354    0.0338        0.00       9.03
+                          mlevel                         148       142        85.8        244
+                          mtype*mlevel                  1.05      1.00        0.00       12.7
+                          msize*mlevel                  26.0      24.9        9.12       57.0
+                          mtype*msize*mlevel            1.16      1.11        0.00       13.0
+                          nsize                         29.8      28.5        10.9       63.5
+                          mtype*nsize                  -1.56     -1.50        0.00       6.84
+                          msize*nsize                   16.8      16.1        4.10       42.4
+                          mtype*msize*nsize             6.17      5.90        0.00       23.8
+                          mlevel*nsize                 -5.06     -4.84        0.00       0.00
+                          mtype*mlevel*nsize           -4.10     -3.92        0.00       3.15
+                          msize*mlevel*nsize           -5.19     -4.96        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.44     -4.25        0.00       1.86
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0296        0.0264      0.0000     0.1226
+                       msize                          0.0181        0.0150      0.0000     0.1009
+                       mtype*msize                    0.0033        0.0002      0.0000     0.0610
+                       mlevel                         0.4765        0.4690      0.3221     0.5794
+                       mtype*mlevel                   0.0097        0.0036      0.0000     0.0648
+                       msize*mlevel                   0.0891        0.0828      0.0041     0.1992
+                       mtype*msize*mlevel             0.0100        0.0039      0.0000     0.0659
+                       nsize                          0.1042        0.0948      0.0030     0.2089
+                       mtype*nsize                    0.0046       -0.0046      0.0000     0.0211
+                       msize*nsize                    0.0630        0.0537      0.0000     0.1530
+                       mtype*msize*nsize              0.0291        0.0199      0.0000     0.0959
+                       mlevel*nsize                   0.0030       -0.0152      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0060       -0.0122      0.0000     0.0000
+                       msize*mlevel*nsize             0.0026       -0.0156      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0050       -0.0133      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.1683        0.0832      0.0112     0.2170
+                       msize                         0.1104        0.0491      0.0012     0.1709
+                       mtype*msize                   0.0220        0.0008      0.0000     0.0859
+                       mlevel                        0.7653        0.6168      0.4718     0.7177
+                       mtype*mlevel                  0.0621        0.0121      0.0000     0.1171
+                       msize*mlevel                  0.3788        0.2212      0.0867     0.3726
+                       mtype*msize*mlevel            0.0643        0.0133      0.0000     0.1192
+                       nsize                         0.4162        0.2454      0.1021     0.3981
+                       mtype*nsize                   0.0303       -0.0159      0.0000     0.0665
+                       msize*nsize                   0.3013        0.1557      0.0410     0.3064
+                       mtype*msize*nsize             0.1662        0.0640      0.0000     0.1988
+                       mlevel*nsize                  0.0201       -0.0551      0.0000     0.0000
+                       mtype*mlevel*nsize            0.0396       -0.0437      0.0000     0.0318
+                       msize*mlevel*nsize            0.0173       -0.0567      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0328       -0.0477      0.0000     0.0190
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.01529024   0.01529024      9.71    0.0031
+                    msize                            1   0.00937300   0.00937300      5.95    0.0184
+                    mtype*msize                      1   0.00170072   0.00170072      1.08    0.3038
+                    mlevel                           2   0.24637511   0.12318755     78.25    <.0001
+                    mtype*mlevel                     2   0.00500704   0.00250352      1.59    0.2144
+                    msize*mlevel                     2   0.04607315   0.02303657     14.63    <.0001
+                    mtype*msize*mlevel               2   0.00519046   0.00259523      1.65    0.2030
+                    nsize                            3   0.05386333   0.01795444     11.41    <.0001
+                    mtype*nsize                      3   0.00236036   0.00078679      0.50    0.6842
+                    msize*nsize                      3   0.03258574   0.01086191      6.90    0.0006
+                    mtype*msize*nsize                3   0.01506016   0.00502005      3.19    0.0319
+                    mlevel*nsize                     6   0.00155038   0.00025840      0.16    0.9850
+                    mtype*mlevel*nsize               6   0.00311579   0.00051930      0.33    0.9179
+                    msize*mlevel*nsize               6   0.00133193   0.00022199      0.14    0.9900
+                    mtype*msize*mlevel*nsize         6   0.00256096   0.00042683      0.27    0.9478
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         8.31      7.95        1.09       26.6
+                          msize                         4.71      4.50       0.116       19.8
+                          mtype*msize                 0.0354    0.0338        0.00       9.03
+                          mlevel                         148       142        85.8        244
+                          mtype*mlevel                  1.05      1.00        0.00       12.7
+                          msize*mlevel                  26.0      24.9        9.12       57.0
+                          mtype*msize*mlevel            1.16      1.11        0.00       13.0
+                          nsize                         29.8      28.5        10.9       63.5
+                          mtype*nsize                  -1.56     -1.50        0.00       6.84
+                          msize*nsize                   16.8      16.1        4.10       42.4
+                          mtype*msize*nsize             6.17      5.90        0.00       23.8
+                          mlevel*nsize                 -5.06     -4.84        0.00       0.00
+                          mtype*mlevel*nsize           -4.10     -3.92        0.00       3.15
+                          msize*mlevel*nsize           -5.19     -4.96        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.44     -4.25        0.00       1.86
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0296        0.0264      0.0000     0.1226
+                       msize                          0.0181        0.0150      0.0000     0.1009
+                       mtype*msize                    0.0033        0.0002      0.0000     0.0610
+                       mlevel                         0.4765        0.4690      0.3221     0.5794
+                       mtype*mlevel                   0.0097        0.0036      0.0000     0.0648
+                       msize*mlevel                   0.0891        0.0828      0.0041     0.1992
+                       mtype*msize*mlevel             0.0100        0.0039      0.0000     0.0659
+                       nsize                          0.1042        0.0948      0.0030     0.2089
+                       mtype*nsize                    0.0046       -0.0046      0.0000     0.0211
+                       msize*nsize                    0.0630        0.0537      0.0000     0.1530
+                       mtype*msize*nsize              0.0291        0.0199      0.0000     0.0959
+                       mlevel*nsize                   0.0030       -0.0152      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0060       -0.0122      0.0000     0.0000
+                       msize*mlevel*nsize             0.0026       -0.0156      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0050       -0.0133      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.1683        0.0832      0.0112     0.2170
+                       msize                         0.1104        0.0491      0.0012     0.1709
+                       mtype*msize                   0.0220        0.0008      0.0000     0.0859
+                       mlevel                        0.7653        0.6168      0.4718     0.7177
+                       mtype*mlevel                  0.0621        0.0121      0.0000     0.1171
+                       msize*mlevel                  0.3788        0.2212      0.0867     0.3726
+                       mtype*msize*mlevel            0.0643        0.0133      0.0000     0.1192
+                       nsize                         0.4162        0.2454      0.1021     0.3981
+                       mtype*nsize                   0.0303       -0.0159      0.0000     0.0665
+                       msize*nsize                   0.3013        0.1557      0.0410     0.3064
+                       mtype*msize*nsize             0.1662        0.0640      0.0000     0.1988
+                       mlevel*nsize                  0.0201       -0.0551      0.0000     0.0000
+                       mtype*mlevel*nsize            0.0396       -0.0437      0.0000     0.0318
+                       msize*mlevel*nsize            0.0173       -0.0567      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0328       -0.0477      0.0000     0.0190
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     6
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                               Dependent Variable: rmsea                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.40981589   0.00871949      9.62    <.0001
+                       Error                  48      0.04349769   0.00090620                    
+                       Corrected Total        95      0.45331358                                 
+
+                                                 Overall Noncentrality          
+
+                                        Min Var Unbiased Estimate  386.39       
+                                        Low MSE Estimate           369.59       
+                                        95% Confidence Limits      (229.7,624.8)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.90       
+                                         Omega-Square           0.81       
+                                         95% Confidence Limits  (0.71,0.87)
+
+                                       R-Square  Coeff Var  Root MSE  rmsea Mean
+                                       --------  ---------  --------  ----------
+                                       0.904045   37.58159  0.030103    0.080101
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.01435603   0.01435603     15.84    0.0002
+                    msize                            1  0.09469180   0.09469180    104.49    <.0001
+                    mtype*msize                      1  0.01340700   0.01340700     14.79    0.0004
+                    mlevel                           2  0.22633090   0.11316545    124.88    <.0001
+                    mtype*mlevel                     2  0.00174594   0.00087297      0.96    0.3889
+                    msize*mlevel                     2  0.03911186   0.01955593     21.58    <.0001
+                    mtype*msize*mlevel               2  0.00552510   0.00276255      3.05    0.0567
+                    nsize                            3  0.00254722   0.00084907      0.94    0.4302
+                    mtype*nsize                      3  0.00092708   0.00030903      0.34    0.7958
+                    msize*nsize                      3  0.00415692   0.00138564      1.53    0.2190
+                    mtype*msize*nsize                3  0.00284644   0.00094881      1.05    0.3804
+                    mlevel*nsize                     6  0.00187092   0.00031182      0.34    0.9099
+                    mtype*mlevel*nsize               6  0.00132153   0.00022025      0.24    0.9598
+                    msize*mlevel*nsize               6  0.00043050   0.00007175      0.08    0.9979
+                    mtype*msize*mlevel*nsize         6  0.00054665   0.00009111      0.10    0.9960
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         14.2      13.6        3.41       36.9
+                          msize                         99.1      94.8        54.3        170
+                          mtype*msize                   13.2      12.6        2.97       35.2
+                          mlevel                         237       227         145        379
+                          mtype*mlevel                -0.154    -0.147        0.00       9.72
+                          msize*mlevel                  39.4      37.7        16.7       78.2
+                          mtype*msize*mlevel            3.84      3.68        0.00       18.7
+                          nsize                       -0.306    -0.293        0.00       10.4
+                          mtype*nsize                  -2.02     -1.93        0.00       5.19
+                          msize*nsize                   1.40      1.34        0.00       14.3
+                          mtype*msize*nsize           0.0102   0.00974        0.00       11.2
+                          mlevel*nsize                 -4.02     -3.85        0.00       3.44
+                          mtype*mlevel*nsize           -4.60     -4.40        0.00       1.17
+                          msize*mlevel*nsize           -5.54     -5.30        0.00       0.00
+                          mtype*msize*mlevel*nsize     -5.42     -5.19        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0317        0.0296      0.0000     0.1263
+                       msize                          0.2089        0.2065      0.0798     0.3415
+                       mtype*msize                    0.0296        0.0275      0.0000     0.1226
+                       mlevel                         0.4993        0.4943      0.3475     0.5986
+                       mtype*mlevel                   0.0039       -0.0001      0.0000     0.0412
+                       msize*mlevel                   0.0863        0.0821      0.0032     0.1955
+                       mtype*msize*mlevel             0.0122        0.0082      0.0000     0.0721
+                       nsize                          0.0056       -0.0004      0.0000     0.0278
+                       mtype*nsize                    0.0020       -0.0039      0.0000     0.0000
+                       msize*nsize                    0.0092        0.0032      0.0000     0.0444
+                       mtype*msize*nsize              0.0063        0.0003      0.0000     0.0314
+                       mlevel*nsize                   0.0041       -0.0079      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0029       -0.0091      0.0000     0.0000
+                       msize*mlevel*nsize             0.0009       -0.0110      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0012       -0.0108      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.2481        0.1339      0.0343     0.2778
+                       msize                         0.6852        0.5188      0.3612     0.6386
+                       mtype*msize                   0.2356        0.1256      0.0300     0.2683
+                       mlevel                        0.8388        0.7207      0.6011     0.7978
+                       mtype*mlevel                  0.0386       -0.0008      0.0000     0.0919
+                       msize*mlevel                  0.4735        0.3001      0.1481     0.4488
+                       mtype*msize*mlevel            0.1127        0.0409      0.0000     0.1632
+                       nsize                         0.0553       -0.0020      0.0000     0.0976
+                       mtype*nsize                   0.0209       -0.0210      0.0000     0.0512
+                       msize*nsize                   0.0872        0.0163      0.0000     0.1300
+                       mtype*msize*nsize             0.0614        0.0015      0.0000     0.1042
+                       mlevel*nsize                  0.0412       -0.0427      0.0000     0.0346
+                       mtype*mlevel*nsize            0.0295       -0.0497      0.0000     0.0121
+                       msize*mlevel*nsize            0.0098       -0.0611      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0124       -0.0596      0.0000     0.0000
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.01435603   0.01435603     15.84    0.0002
+                    msize                            1   0.09469180   0.09469180    104.49    <.0001
+                    mtype*msize                      1   0.01340700   0.01340700     14.79    0.0004
+                    mlevel                           2   0.22633090   0.11316545    124.88    <.0001
+                    mtype*mlevel                     2   0.00174594   0.00087297      0.96    0.3889
+                    msize*mlevel                     2   0.03911186   0.01955593     21.58    <.0001
+                    mtype*msize*mlevel               2   0.00552510   0.00276255      3.05    0.0567
+                    nsize                            3   0.00254722   0.00084907      0.94    0.4302
+                    mtype*nsize                      3   0.00092708   0.00030903      0.34    0.7958
+                    msize*nsize                      3   0.00415692   0.00138564      1.53    0.2190
+                    mtype*msize*nsize                3   0.00284644   0.00094881      1.05    0.3804
+                    mlevel*nsize                     6   0.00187092   0.00031182      0.34    0.9099
+                    mtype*mlevel*nsize               6   0.00132153   0.00022025      0.24    0.9598
+                    msize*mlevel*nsize               6   0.00043050   0.00007175      0.08    0.9979
+                    mtype*msize*mlevel*nsize         6   0.00054665   0.00009111      0.10    0.9960
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         14.2      13.6        3.41       36.9
+                          msize                         99.1      94.8        54.3        170
+                          mtype*msize                   13.2      12.6        2.97       35.2
+                          mlevel                         237       227         145        379
+                          mtype*mlevel                -0.154    -0.147        0.00       9.72
+                          msize*mlevel                  39.4      37.7        16.7       78.2
+                          mtype*msize*mlevel            3.84      3.68        0.00       18.7
+                          nsize                       -0.306    -0.293        0.00       10.4
+                          mtype*nsize                  -2.02     -1.93        0.00       5.19
+                          msize*nsize                   1.40      1.34        0.00       14.3
+                          mtype*msize*nsize           0.0102   0.00974        0.00       11.2
+                          mlevel*nsize                 -4.02     -3.85        0.00       3.44
+                          mtype*mlevel*nsize           -4.60     -4.40        0.00       1.17
+                          msize*mlevel*nsize           -5.54     -5.30        0.00       0.00
+                          mtype*msize*mlevel*nsize     -5.42     -5.19        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0317        0.0296      0.0000     0.1263
+                       msize                          0.2089        0.2065      0.0798     0.3415
+                       mtype*msize                    0.0296        0.0275      0.0000     0.1226
+                       mlevel                         0.4993        0.4943      0.3475     0.5986
+                       mtype*mlevel                   0.0039       -0.0001      0.0000     0.0412
+                       msize*mlevel                   0.0863        0.0821      0.0032     0.1955
+                       mtype*msize*mlevel             0.0122        0.0082      0.0000     0.0721
+                       nsize                          0.0056       -0.0004      0.0000     0.0278
+                       mtype*nsize                    0.0020       -0.0039      0.0000     0.0000
+                       msize*nsize                    0.0092        0.0032      0.0000     0.0444
+                       mtype*msize*nsize              0.0063        0.0003      0.0000     0.0314
+                       mlevel*nsize                   0.0041       -0.0079      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0029       -0.0091      0.0000     0.0000
+                       msize*mlevel*nsize             0.0009       -0.0110      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0012       -0.0108      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.2481        0.1339      0.0343     0.2778
+                       msize                         0.6852        0.5188      0.3612     0.6386
+                       mtype*msize                   0.2356        0.1256      0.0300     0.2683
+                       mlevel                        0.8388        0.7207      0.6011     0.7978
+                       mtype*mlevel                  0.0386       -0.0008      0.0000     0.0919
+                       msize*mlevel                  0.4735        0.3001      0.1481     0.4488
+                       mtype*msize*mlevel            0.1127        0.0409      0.0000     0.1632
+                       nsize                         0.0553       -0.0020      0.0000     0.0976
+                       mtype*nsize                   0.0209       -0.0210      0.0000     0.0512
+                       msize*nsize                   0.0872        0.0163      0.0000     0.1300
+                       mtype*msize*nsize             0.0614        0.0015      0.0000     0.1042
+                       mlevel*nsize                  0.0412       -0.0427      0.0000     0.0346
+                       mtype*mlevel*nsize            0.0295       -0.0497      0.0000     0.0121
+                       msize*mlevel*nsize            0.0098       -0.0611      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0124       -0.0596      0.0000     0.0000
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     7
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                                Dependent Variable: cfi                          
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.06213419   0.00132200      6.47    <.0001
+                       Error                  48      0.00980497   0.00020427                    
+                       Corrected Total        95      0.07193916                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  244.5          
+                                       Low MSE Estimate           233.87         
+                                       95% Confidence Limits      (135.75,411.24)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.86       
+                                         Omega-Square           0.73       
+                                         95% Confidence Limits  (0.59,0.81)
+
+                                        R-Square  Coeff Var  Root MSE  cfi Mean
+                                        --------  ---------  --------  --------
+                                        0.863705   1.470411  0.014292  0.971995
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.00325269   0.00325269     15.92    0.0002
+                    msize                            1  0.00317240   0.00317240     15.53    0.0003
+                    mtype*msize                      1  0.00122891   0.00122891      6.02    0.0179
+                    mlevel                           2  0.04567417   0.02283709    111.80    <.0001
+                    mtype*mlevel                     2  0.00126125   0.00063062      3.09    0.0548
+                    msize*mlevel                     2  0.00401591   0.00200795      9.83    0.0003
+                    mtype*msize*mlevel               2  0.00025833   0.00012916      0.63    0.5357
+                    nsize                            3  0.00038127   0.00012709      0.62    0.6041
+                    mtype*nsize                      3  0.00019643   0.00006548      0.32    0.8105
+                    msize*nsize                      3  0.00045433   0.00015144      0.74    0.5326
+                    mtype*msize*nsize                3  0.00045416   0.00015139      0.74    0.5328
+                    mlevel*nsize                     6  0.00094457   0.00015743      0.77    0.5967
+                    mtype*mlevel*nsize               6  0.00057648   0.00009608      0.47    0.8269
+                    msize*mlevel*nsize               6  0.00013502   0.00002250      0.11    0.9948
+                    mtype*msize*mlevel*nsize         6  0.00012828   0.00002138      0.10    0.9955
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         14.3      13.6        3.45       37.1
+                          msize                         13.9      13.3        3.28       36.4
+                          mtype*msize                   4.77      4.56       0.129       19.9
+                          mlevel                         212       203         128        341
+                          mtype*mlevel                  3.92      3.75        0.00       18.9
+                          msize*mlevel                  16.8      16.1        4.38       41.9
+                          mtype*msize*mlevel          -0.788    -0.754        0.00       7.85
+                          nsize                        -1.21     -1.16        0.00       7.93
+                          mtype*nsize                  -2.08     -1.99        0.00       4.94
+                          msize*nsize                 -0.869    -0.831        0.00       8.91
+                          mtype*msize*nsize           -0.869    -0.832        0.00       8.90
+                          mlevel*nsize                 -1.57     -1.50        0.00       10.2
+                          mtype*mlevel*nsize           -3.30     -3.15        0.00       5.74
+                          msize*mlevel*nsize           -5.37     -5.13        0.00       0.00
+                          mtype*msize*mlevel*nsize     -5.40     -5.16        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0452        0.0423      0.0000     0.1482
+                       msize                          0.0441        0.0411      0.0000     0.1465
+                       mtype*msize                    0.0171        0.0142      0.0000     0.0987
+                       mlevel                         0.6349        0.6274      0.5089     0.7103
+                       mtype*mlevel                   0.0175        0.0118      0.0000     0.0854
+                       msize*mlevel                   0.0558        0.0500      0.0000     0.1532
+                       mtype*msize*mlevel             0.0036       -0.0021      0.0000     0.0396
+                       nsize                          0.0053       -0.0032      0.0000     0.0259
+                       mtype*nsize                    0.0027       -0.0058      0.0000     0.0050
+                       msize*nsize                    0.0063       -0.0022      0.0000     0.0316
+                       mtype*msize*nsize              0.0063       -0.0022      0.0000     0.0316
+                       mlevel*nsize                   0.0131       -0.0039      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0080       -0.0090      0.0000     0.0000
+                       msize*mlevel*nsize             0.0019       -0.0151      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0018       -0.0152      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.2491        0.1345      0.0347     0.2785
+                       msize                         0.2445        0.1315      0.0330     0.2750
+                       mtype*msize                   0.1114        0.0497      0.0013     0.1717
+                       mlevel                        0.8233        0.6977      0.5716     0.7804
+                       mtype*mlevel                  0.1140        0.0417      0.0000     0.1643
+                       msize*mlevel                  0.2906        0.1554      0.0436     0.3040
+                       mtype*msize*mlevel            0.0257       -0.0077      0.0000     0.0756
+                       nsize                         0.0374       -0.0119      0.0000     0.0763
+                       mtype*nsize                   0.0196       -0.0217      0.0000     0.0490
+                       msize*nsize                   0.0443       -0.0081      0.0000     0.0849
+                       mtype*msize*nsize             0.0443       -0.0082      0.0000     0.0849
+                       mlevel*nsize                  0.0879       -0.0145      0.0000     0.0959
+                       mtype*mlevel*nsize            0.0555       -0.0342      0.0000     0.0564
+                       msize*mlevel*nsize            0.0136       -0.0589      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0129       -0.0593      0.0000     0.0000
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.00325269   0.00325269     15.92    0.0002
+                    msize                            1   0.00317240   0.00317240     15.53    0.0003
+                    mtype*msize                      1   0.00122891   0.00122891      6.02    0.0179
+                    mlevel                           2   0.04567417   0.02283709    111.80    <.0001
+                    mtype*mlevel                     2   0.00126125   0.00063062      3.09    0.0548
+                    msize*mlevel                     2   0.00401591   0.00200795      9.83    0.0003
+                    mtype*msize*mlevel               2   0.00025833   0.00012916      0.63    0.5357
+                    nsize                            3   0.00038127   0.00012709      0.62    0.6041
+                    mtype*nsize                      3   0.00019643   0.00006548      0.32    0.8105
+                    msize*nsize                      3   0.00045433   0.00015144      0.74    0.5326
+                    mtype*msize*nsize                3   0.00045416   0.00015139      0.74    0.5328
+                    mlevel*nsize                     6   0.00094457   0.00015743      0.77    0.5967
+                    mtype*mlevel*nsize               6   0.00057648   0.00009608      0.47    0.8269
+                    msize*mlevel*nsize               6   0.00013502   0.00002250      0.11    0.9948
+                    mtype*msize*mlevel*nsize         6   0.00012828   0.00002138      0.10    0.9955
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         14.3      13.6        3.45       37.1
+                          msize                         13.9      13.3        3.28       36.4
+                          mtype*msize                   4.77      4.56       0.129       19.9
+                          mlevel                         212       203         128        341
+                          mtype*mlevel                  3.92      3.75        0.00       18.9
+                          msize*mlevel                  16.8      16.1        4.38       41.9
+                          mtype*msize*mlevel          -0.788    -0.754        0.00       7.85
+                          nsize                        -1.21     -1.16        0.00       7.93
+                          mtype*nsize                  -2.08     -1.99        0.00       4.94
+                          msize*nsize                 -0.869    -0.831        0.00       8.91
+                          mtype*msize*nsize           -0.869    -0.832        0.00       8.90
+                          mlevel*nsize                 -1.57     -1.50        0.00       10.2
+                          mtype*mlevel*nsize           -3.30     -3.15        0.00       5.74
+                          msize*mlevel*nsize           -5.37     -5.13        0.00       0.00
+                          mtype*msize*mlevel*nsize     -5.40     -5.16        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0452        0.0423      0.0000     0.1482
+                       msize                          0.0441        0.0411      0.0000     0.1465
+                       mtype*msize                    0.0171        0.0142      0.0000     0.0987
+                       mlevel                         0.6349        0.6274      0.5089     0.7103
+                       mtype*mlevel                   0.0175        0.0118      0.0000     0.0854
+                       msize*mlevel                   0.0558        0.0500      0.0000     0.1532
+                       mtype*msize*mlevel             0.0036       -0.0021      0.0000     0.0396
+                       nsize                          0.0053       -0.0032      0.0000     0.0259
+                       mtype*nsize                    0.0027       -0.0058      0.0000     0.0050
+                       msize*nsize                    0.0063       -0.0022      0.0000     0.0316
+                       mtype*msize*nsize              0.0063       -0.0022      0.0000     0.0316
+                       mlevel*nsize                   0.0131       -0.0039      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0080       -0.0090      0.0000     0.0000
+                       msize*mlevel*nsize             0.0019       -0.0151      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0018       -0.0152      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.2491        0.1345      0.0347     0.2785
+                       msize                         0.2445        0.1315      0.0330     0.2750
+                       mtype*msize                   0.1114        0.0497      0.0013     0.1717
+                       mlevel                        0.8233        0.6977      0.5716     0.7804
+                       mtype*mlevel                  0.1140        0.0417      0.0000     0.1643
+                       msize*mlevel                  0.2906        0.1554      0.0436     0.3040
+                       mtype*msize*mlevel            0.0257       -0.0077      0.0000     0.0756
+                       nsize                         0.0374       -0.0119      0.0000     0.0763
+                       mtype*nsize                   0.0196       -0.0217      0.0000     0.0490
+                       msize*nsize                   0.0443       -0.0081      0.0000     0.0849
+                       mtype*msize*nsize             0.0443       -0.0082      0.0000     0.0849
+                       mlevel*nsize                  0.0879       -0.0145      0.0000     0.0959
+                       mtype*mlevel*nsize            0.0555       -0.0342      0.0000     0.0564
+                       msize*mlevel*nsize            0.0136       -0.0589      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0129       -0.0593      0.0000     0.0000
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     8
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                                Dependent Variable: nfi                          
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.10370697   0.00220653     13.58    <.0001
+                       Error                  48      0.00780125   0.00016253                    
+                       Corrected Total        95      0.11150822                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  564.51         
+                                       Low MSE Estimate           539.96         
+                                       95% Confidence Limits      (348.19,892.48)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.93       
+                                         Omega-Square           0.86       
+                                         95% Confidence Limits  (0.78,0.90)
+
+                                        R-Square  Coeff Var  Root MSE  nfi Mean
+                                        --------  ---------  --------  --------
+                                        0.930039   1.333682  0.012749  0.955892
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.00986269   0.00986269     60.68    <.0001
+                    msize                            1  0.00172478   0.00172478     10.61    0.0021
+                    mtype*msize                      1  0.00959384   0.00959384     59.03    <.0001
+                    mlevel                           2  0.05311234   0.02655617    163.40    <.0001
+                    mtype*mlevel                     2  0.00113984   0.00056992      3.51    0.0379
+                    msize*mlevel                     2  0.00554330   0.00277165     17.05    <.0001
+                    mtype*msize*mlevel               2  0.00032991   0.00016496      1.01    0.3701
+                    nsize                            3  0.00909272   0.00303091     18.65    <.0001
+                    mtype*nsize                      3  0.00040441   0.00013480      0.83    0.4842
+                    msize*nsize                      3  0.00794304   0.00264768     16.29    <.0001
+                    mtype*msize*nsize                3  0.00375162   0.00125054      7.69    0.0003
+                    mlevel*nsize                     6  0.00032808   0.00005468      0.34    0.9143
+                    mtype*mlevel*nsize               6  0.00060905   0.00010151      0.62    0.7097
+                    msize*mlevel*nsize               6  0.00009265   0.00001544      0.10    0.9966
+                    mtype*msize*mlevel*nsize         6  0.00017871   0.00002978      0.18    0.9801
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         57.2      54.7        27.7        105
+                          msize                         9.17      8.77        1.39       28.2
+                          mtype*msize                   55.6      53.2        26.7        103
+                          mlevel                         311       298         194        490
+                          mtype*mlevel                  4.72      4.52        0.00       20.5
+                          msize*mlevel                  30.7      29.4        11.7       64.4
+                          mtype*msize*mlevel         -0.0547   -0.0523        0.00       9.98
+                          nsize                         50.6      48.4        23.2       96.2
+                          mtype*nsize                 -0.615    -0.589        0.00       9.59
+                          msize*nsize                   43.8      41.9        19.1       85.6
+                          mtype*msize*nsize             19.1      18.3        5.22       46.2
+                          mlevel*nsize                 -4.07     -3.89        0.00       3.29
+                          mtype*mlevel*nsize           -2.41     -2.30        0.00       8.13
+                          msize*mlevel*nsize           -5.45     -5.22        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.95     -4.73        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0884        0.0869      0.0104     0.2079
+                       msize                          0.0155        0.0140      0.0000     0.0953
+                       mtype*msize                    0.0860        0.0845      0.0095     0.2048
+                       mlevel                         0.4763        0.4727      0.3219     0.5792
+                       mtype*mlevel                   0.0102        0.0073      0.0000     0.0664
+                       msize*mlevel                   0.0497        0.0467      0.0000     0.1439
+                       mtype*msize*mlevel             0.0030        0.0000      0.0000     0.0353
+                       nsize                          0.0815        0.0771      0.0000     0.1792
+                       mtype*nsize                    0.0036       -0.0007      0.0000     0.0139
+                       msize*nsize                    0.0712        0.0668      0.0000     0.1649
+                       mtype*msize*nsize              0.0336        0.0292      0.0000     0.1046
+                       mlevel*nsize                   0.0029       -0.0058      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0055       -0.0033      0.0000     0.0000
+                       msize*mlevel*nsize             0.0008       -0.0079      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0016       -0.0071      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.5584        0.3834      0.2239     0.5233
+                       msize                         0.1811        0.0910      0.0142     0.2268
+                       mtype*msize                   0.5515        0.3767      0.2178     0.5174
+                       mlevel                        0.8719        0.7719      0.6685     0.8361
+                       mtype*mlevel                  0.1275        0.0496      0.0000     0.1757
+                       msize*mlevel                  0.4154        0.2506      0.1085     0.4017
+                       mtype*msize*mlevel            0.0406        0.0003      0.0000     0.0942
+                       nsize                         0.5382        0.3555      0.1944     0.5005
+                       mtype*nsize                   0.0493       -0.0054      0.0000     0.0908
+                       msize*nsize                   0.5045        0.3233      0.1658     0.4715
+                       mtype*msize*nsize             0.3247        0.1730      0.0516     0.3249
+                       mlevel*nsize                  0.0404       -0.0433      0.0000     0.0331
+                       mtype*mlevel*nsize            0.0724       -0.0240      0.0000     0.0781
+                       msize*mlevel*nsize            0.0117       -0.0600      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0224       -0.0538      0.0000     0.0000
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.00986269   0.00986269     60.68    <.0001
+                    msize                            1   0.00172478   0.00172478     10.61    0.0021
+                    mtype*msize                      1   0.00959384   0.00959384     59.03    <.0001
+                    mlevel                           2   0.05311234   0.02655617    163.40    <.0001
+                    mtype*mlevel                     2   0.00113984   0.00056992      3.51    0.0379
+                    msize*mlevel                     2   0.00554330   0.00277165     17.05    <.0001
+                    mtype*msize*mlevel               2   0.00032991   0.00016496      1.01    0.3701
+                    nsize                            3   0.00909272   0.00303091     18.65    <.0001
+                    mtype*nsize                      3   0.00040441   0.00013480      0.83    0.4842
+                    msize*nsize                      3   0.00794304   0.00264768     16.29    <.0001
+                    mtype*msize*nsize                3   0.00375162   0.00125054      7.69    0.0003
+                    mlevel*nsize                     6   0.00032808   0.00005468      0.34    0.9143
+                    mtype*mlevel*nsize               6   0.00060905   0.00010151      0.62    0.7097
+                    msize*mlevel*nsize               6   0.00009265   0.00001544      0.10    0.9966
+                    mtype*msize*mlevel*nsize         6   0.00017871   0.00002978      0.18    0.9801
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         57.2      54.7        27.7        105
+                          msize                         9.17      8.77        1.39       28.2
+                          mtype*msize                   55.6      53.2        26.7        103
+                          mlevel                         311       298         194        490
+                          mtype*mlevel                  4.72      4.52        0.00       20.5
+                          msize*mlevel                  30.7      29.4        11.7       64.4
+                          mtype*msize*mlevel         -0.0547   -0.0523        0.00       9.98
+                          nsize                         50.6      48.4        23.2       96.2
+                          mtype*nsize                 -0.615    -0.589        0.00       9.59
+                          msize*nsize                   43.8      41.9        19.1       85.6
+                          mtype*msize*nsize             19.1      18.3        5.22       46.2
+                          mlevel*nsize                 -4.07     -3.89        0.00       3.29
+                          mtype*mlevel*nsize           -2.41     -2.30        0.00       8.13
+                          msize*mlevel*nsize           -5.45     -5.22        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.95     -4.73        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0884        0.0869      0.0104     0.2079
+                       msize                          0.0155        0.0140      0.0000     0.0953
+                       mtype*msize                    0.0860        0.0845      0.0095     0.2048
+                       mlevel                         0.4763        0.4727      0.3219     0.5792
+                       mtype*mlevel                   0.0102        0.0073      0.0000     0.0664
+                       msize*mlevel                   0.0497        0.0467      0.0000     0.1439
+                       mtype*msize*mlevel             0.0030        0.0000      0.0000     0.0353
+                       nsize                          0.0815        0.0771      0.0000     0.1792
+                       mtype*nsize                    0.0036       -0.0007      0.0000     0.0139
+                       msize*nsize                    0.0712        0.0668      0.0000     0.1649
+                       mtype*msize*nsize              0.0336        0.0292      0.0000     0.1046
+                       mlevel*nsize                   0.0029       -0.0058      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0055       -0.0033      0.0000     0.0000
+                       msize*mlevel*nsize             0.0008       -0.0079      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0016       -0.0071      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.5584        0.3834      0.2239     0.5233
+                       msize                         0.1811        0.0910      0.0142     0.2268
+                       mtype*msize                   0.5515        0.3767      0.2178     0.5174
+                       mlevel                        0.8719        0.7719      0.6685     0.8361
+                       mtype*mlevel                  0.1275        0.0496      0.0000     0.1757
+                       msize*mlevel                  0.4154        0.2506      0.1085     0.4017
+                       mtype*msize*mlevel            0.0406        0.0003      0.0000     0.0942
+                       nsize                         0.5382        0.3555      0.1944     0.5005
+                       mtype*nsize                   0.0493       -0.0054      0.0000     0.0908
+                       msize*nsize                   0.5045        0.3233      0.1658     0.4715
+                       mtype*msize*nsize             0.3247        0.1730      0.0516     0.3249
+                       mlevel*nsize                  0.0404       -0.0433      0.0000     0.0331
+                       mtype*mlevel*nsize            0.0724       -0.0240      0.0000     0.0781
+                       msize*mlevel*nsize            0.0117       -0.0600      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0224       -0.0538      0.0000     0.0000
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026     9
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                                Dependent Variable: nnfi                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.26835297   0.00570964      6.13    <.0001
+                       Error                  48      0.04473017   0.00093188                    
+                       Corrected Total        95      0.31308314                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  228.97         
+                                       Low MSE Estimate           219.02         
+                                       95% Confidence Limits      (125.51,387.83)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.86       
+                                         Omega-Square           0.72       
+                                         95% Confidence Limits  (0.57,0.80)
+
+                                        R-Square  Coeff Var  Root MSE  nnfi Mean
+                                        --------  ---------  --------  ---------
+                                        0.857130   3.215116  0.030527   0.949474
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.00675700   0.00675700      7.25    0.0097
+                    msize                            1  0.05171569   0.05171569     55.50    <.0001
+                    mtype*msize                      1  0.00033335   0.00033335      0.36    0.5526
+                    mlevel                           2  0.15309294   0.07654647     82.14    <.0001
+                    mtype*mlevel                     2  0.00326387   0.00163193      1.75    0.1845
+                    msize*mlevel                     2  0.03743180   0.01871590     20.08    <.0001
+                    mtype*msize*mlevel               2  0.00039085   0.00019543      0.21    0.8116
+                    nsize                            3  0.00411090   0.00137030      1.47    0.2344
+                    mtype*nsize                      3  0.00120700   0.00040233      0.43    0.7312
+                    msize*nsize                      3  0.00401846   0.00133949      1.44    0.2435
+                    mtype*msize*nsize                3  0.00175863   0.00058621      0.63    0.5998
+                    mlevel*nsize                     6  0.00099117   0.00016519      0.18    0.9817
+                    mtype*mlevel*nsize               6  0.00172733   0.00028789      0.31    0.9293
+                    msize*mlevel*nsize               6  0.00056885   0.00009481      0.10    0.9959
+                    mtype*msize*mlevel*nsize         6  0.00098515   0.00016419      0.18    0.9820
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         5.95      5.69       0.403       22.2
+                          msize                         52.2      49.9        24.6       97.7
+                          mtype*msize                 -0.657    -0.629        0.00       6.47
+                          mlevel                         155       149        90.6        255
+                          mtype*mlevel                  1.36      1.30        0.00       13.4
+                          msize*mlevel                  36.5      34.9        15.0       73.6
+                          mtype*msize*mlevel           -1.60     -1.53        0.00       4.50
+                          nsize                         1.23      1.17        0.00       14.0
+                          mtype*nsize                  -1.76     -1.68        0.00       6.17
+                          msize*nsize                   1.13      1.08        0.00       13.8
+                          mtype*msize*nsize            -1.19     -1.14        0.00       7.99
+                          mlevel*nsize                 -4.98     -4.76        0.00       0.00
+                          mtype*mlevel*nsize           -4.22     -4.04        0.00       2.71
+                          msize*mlevel*nsize           -5.42     -5.18        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.99     -4.77        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0216        0.0186      0.0000     0.1079
+                       msize                          0.1652        0.1617      0.0500     0.2962
+                       mtype*msize                    0.0011       -0.0019      0.0000     0.0471
+                       mlevel                         0.4890        0.4816      0.3360     0.5899
+                       mtype*mlevel                   0.0104        0.0045      0.0000     0.0670
+                       msize*mlevel                   0.1196        0.1133      0.0168     0.2368
+                       mtype*msize*mlevel             0.0012       -0.0047      0.0000     0.0172
+                       nsize                          0.0131        0.0042      0.0000     0.0578
+                       mtype*nsize                    0.0039       -0.0051      0.0000     0.0158
+                       msize*nsize                    0.0128        0.0039      0.0000     0.0569
+                       mtype*msize*nsize              0.0056       -0.0033      0.0000     0.0278
+                       mlevel*nsize                   0.0032       -0.0146      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0055       -0.0123      0.0000     0.0000
+                       msize*mlevel*nsize             0.0018       -0.0160      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0031       -0.0147      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.1312        0.0611      0.0042     0.1878
+                       msize                         0.5362        0.3621      0.2043     0.5044
+                       mtype*msize                   0.0074       -0.0067      0.0000     0.0632
+                       mlevel                        0.7739        0.6283      0.4856     0.7268
+                       mtype*mlevel                  0.0680        0.0154      0.0000     0.1229
+                       msize*mlevel                  0.4556        0.2845      0.1352     0.4341
+                       mtype*msize*mlevel            0.0087       -0.0167      0.0000     0.0447
+                       nsize                         0.0842        0.0145      0.0000     0.1271
+                       mtype*nsize                   0.0263       -0.0181      0.0000     0.0604
+                       msize*nsize                   0.0824        0.0135      0.0000     0.1254
+                       mtype*msize*nsize             0.0378       -0.0117      0.0000     0.0768
+                       mlevel*nsize                  0.0217       -0.0542      0.0000     0.0000
+                       mtype*mlevel*nsize            0.0372       -0.0451      0.0000     0.0275
+                       msize*mlevel*nsize            0.0126       -0.0595      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0215       -0.0543      0.0000     0.0000
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.00675700   0.00675700      7.25    0.0097
+                    msize                            1   0.05171569   0.05171569     55.50    <.0001
+                    mtype*msize                      1   0.00033335   0.00033335      0.36    0.5526
+                    mlevel                           2   0.15309294   0.07654647     82.14    <.0001
+                    mtype*mlevel                     2   0.00326387   0.00163193      1.75    0.1845
+                    msize*mlevel                     2   0.03743180   0.01871590     20.08    <.0001
+                    mtype*msize*mlevel               2   0.00039085   0.00019543      0.21    0.8116
+                    nsize                            3   0.00411090   0.00137030      1.47    0.2344
+                    mtype*nsize                      3   0.00120700   0.00040233      0.43    0.7312
+                    msize*nsize                      3   0.00401846   0.00133949      1.44    0.2435
+                    mtype*msize*nsize                3   0.00175863   0.00058621      0.63    0.5998
+                    mlevel*nsize                     6   0.00099117   0.00016519      0.18    0.9817
+                    mtype*mlevel*nsize               6   0.00172733   0.00028789      0.31    0.9293
+                    msize*mlevel*nsize               6   0.00056885   0.00009481      0.10    0.9959
+                    mtype*msize*mlevel*nsize         6   0.00098515   0.00016419      0.18    0.9820
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         5.95      5.69       0.403       22.2
+                          msize                         52.2      49.9        24.6       97.7
+                          mtype*msize                 -0.657    -0.629        0.00       6.47
+                          mlevel                         155       149        90.6        255
+                          mtype*mlevel                  1.36      1.30        0.00       13.4
+                          msize*mlevel                  36.5      34.9        15.0       73.6
+                          mtype*msize*mlevel           -1.60     -1.53        0.00       4.50
+                          nsize                         1.23      1.17        0.00       14.0
+                          mtype*nsize                  -1.76     -1.68        0.00       6.17
+                          msize*nsize                   1.13      1.08        0.00       13.8
+                          mtype*msize*nsize            -1.19     -1.14        0.00       7.99
+                          mlevel*nsize                 -4.98     -4.76        0.00       0.00
+                          mtype*mlevel*nsize           -4.22     -4.04        0.00       2.71
+                          msize*mlevel*nsize           -5.42     -5.18        0.00       0.00
+                          mtype*msize*mlevel*nsize     -4.99     -4.77        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0216        0.0186      0.0000     0.1079
+                       msize                          0.1652        0.1617      0.0500     0.2962
+                       mtype*msize                    0.0011       -0.0019      0.0000     0.0471
+                       mlevel                         0.4890        0.4816      0.3360     0.5899
+                       mtype*mlevel                   0.0104        0.0045      0.0000     0.0670
+                       msize*mlevel                   0.1196        0.1133      0.0168     0.2368
+                       mtype*msize*mlevel             0.0012       -0.0047      0.0000     0.0172
+                       nsize                          0.0131        0.0042      0.0000     0.0578
+                       mtype*nsize                    0.0039       -0.0051      0.0000     0.0158
+                       msize*nsize                    0.0128        0.0039      0.0000     0.0569
+                       mtype*msize*nsize              0.0056       -0.0033      0.0000     0.0278
+                       mlevel*nsize                   0.0032       -0.0146      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0055       -0.0123      0.0000     0.0000
+                       msize*mlevel*nsize             0.0018       -0.0160      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0031       -0.0147      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.1312        0.0611      0.0042     0.1878
+                       msize                         0.5362        0.3621      0.2043     0.5044
+                       mtype*msize                   0.0074       -0.0067      0.0000     0.0632
+                       mlevel                        0.7739        0.6283      0.4856     0.7268
+                       mtype*mlevel                  0.0680        0.0154      0.0000     0.1229
+                       msize*mlevel                  0.4556        0.2845      0.1352     0.4341
+                       mtype*msize*mlevel            0.0087       -0.0167      0.0000     0.0447
+                       nsize                         0.0842        0.0145      0.0000     0.1271
+                       mtype*nsize                   0.0263       -0.0181      0.0000     0.0604
+                       msize*nsize                   0.0824        0.0135      0.0000     0.1254
+                       mtype*msize*nsize             0.0378       -0.0117      0.0000     0.0768
+                       mlevel*nsize                  0.0217       -0.0542      0.0000     0.0000
+                       mtype*mlevel*nsize            0.0372       -0.0451      0.0000     0.0275
+                       msize*mlevel*nsize            0.0126       -0.0595      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0215       -0.0543      0.0000     0.0000
+
+                                                   The Jenner System               16:59 Tuesday, December 8, 2026    10
+
+                                                   The GLM Procedure
+                                                Class Level Information       
+
+                                          Class       Levels  Values          
+                                          --------  --------  ----------------
+                                          mtype            2  CFA SEM         
+                                          msize            2  big small       
+                                          mlevel           3  LV1 LV2 TRU     
+                                          nsize            4  100 200 500 1000
+
+                                         Number of Observations Read        96
+                                         Number of Observations Used        96
+
+                                                   The GLM Procedure
+                                               Dependent Variable: gamma                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  47      0.05367965   0.00114212      5.13    <.0001
+                       Error                  48      0.01068957   0.00022270                    
+                       Corrected Total        95      0.06436922                                 
+
+                                                 Overall Noncentrality           
+
+                                       Min Var Unbiased Estimate  184            
+                                       Low MSE Estimate           176            
+                                       95% Confidence Limits      (95.978,319.95)
+
+                                         Proportion of Variation Accounted for
+
+                                         Eta-Square             0.83       
+                                         Omega-Square           0.67       
+                                         95% Confidence Limits  (0.50,0.77)
+
+                                       R-Square  Coeff Var  Root MSE  gamma Mean
+                                       --------  ---------  --------  ----------
+                                       0.833933   1.537792  0.014923    0.970425
+
+                    Source                          DF   Type I SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  ----------  -----------  --------  --------
+                    mtype                            1  0.00141720   0.00141720      6.36    0.0150
+                    msize                            1  0.00015497   0.00015497      0.70    0.4083
+                    mtype*msize                      1  0.00003894   0.00003894      0.17    0.6777
+                    mlevel                           2  0.04820335   0.02410167    108.23    <.0001
+                    mtype*mlevel                     2  0.00025570   0.00012785      0.57    0.5670
+                    msize*mlevel                     2  0.00014681   0.00007341      0.33    0.7208
+                    mtype*msize*mlevel               2  0.00022068   0.00011034      0.50    0.6124
+                    nsize                            3  0.00006117   0.00002039      0.09    0.9643
+                    mtype*nsize                      3  0.00012647   0.00004216      0.19    0.9032
+                    msize*nsize                      3  0.00052729   0.00017576      0.79    0.5059
+                    mtype*msize*nsize                3  0.00103024   0.00034341      1.54    0.2157
+                    mlevel*nsize                     6  0.00060419   0.00010070      0.45    0.8398
+                    mtype*mlevel*nsize               6  0.00063737   0.00010623      0.48    0.8221
+                    msize*mlevel*nsize               6  0.00013629   0.00002271      0.10    0.9958
+                    mtype*msize*mlevel*nsize         6  0.00011898   0.00001983      0.09    0.9971
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         5.10      4.88       0.202       20.6
+                          msize                       -0.333    -0.319        0.00       7.81
+                          mtype*msize                 -0.832    -0.796        0.00       5.42
+                          mlevel                         205       196         124        331
+                          mtype*mlevel                -0.900    -0.861        0.00       7.48
+                          msize*mlevel                 -1.37     -1.31        0.00       5.69
+                          mtype*msize*mlevel           -1.05     -1.00        0.00       6.95
+                          nsize                        -2.74     -2.62        0.00      0.753
+                          mtype*nsize                  -2.46     -2.35        0.00       3.05
+                          msize*nsize                 -0.731    -0.699        0.00       9.28
+                          mtype*msize*nsize             1.43      1.37        0.00       14.4
+                          mlevel*nsize                 -3.40     -3.25        0.00       5.43
+                          mtype*mlevel*nsize           -3.26     -3.12        0.00       5.85
+                          msize*mlevel*nsize           -5.41     -5.18        0.00       0.00
+                          mtype*msize*mlevel*nsize     -5.49     -5.25        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0220        0.0185      0.0000     0.1087
+                       msize                          0.0024       -0.0010      0.0000     0.0567
+                       mtype*msize                    0.0006       -0.0028      0.0000     0.0411
+                       mlevel                         0.7489        0.7394      0.6552     0.8017
+                       mtype*mlevel                   0.0040       -0.0029      0.0000     0.0419
+                       msize*mlevel                   0.0023       -0.0046      0.0000     0.0297
+                       mtype*msize*mlevel             0.0034       -0.0035      0.0000     0.0386
+                       nsize                          0.0010       -0.0094      0.0000     0.0000
+                       mtype*nsize                    0.0020       -0.0084      0.0000     0.0000
+                       msize*nsize                    0.0082       -0.0022      0.0000     0.0404
+                       mtype*msize*nsize              0.0160        0.0056      0.0000     0.0660
+                       mlevel*nsize                   0.0094       -0.0113      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0099       -0.0108      0.0000     0.0000
+                       msize*mlevel*nsize             0.0021       -0.0186      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0018       -0.0188      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.1171        0.0529      0.0021     0.1764
+                       msize                         0.0143       -0.0032      0.0000     0.0752
+                       mtype*msize                   0.0036       -0.0087      0.0000     0.0534
+                       mlevel                        0.8185        0.6908      0.5627     0.7750
+                       mtype*mlevel                  0.0234       -0.0090      0.0000     0.0723
+                       msize*mlevel                  0.0135       -0.0142      0.0000     0.0559
+                       mtype*msize*mlevel            0.0202       -0.0106      0.0000     0.0676
+                       nsize                         0.0057       -0.0292      0.0000     0.0078
+                       mtype*nsize                   0.0117       -0.0260      0.0000     0.0308
+                       msize*nsize                   0.0470       -0.0066      0.0000     0.0881
+                       mtype*msize*nsize             0.0879        0.0167      0.0000     0.1307
+                       mlevel*nsize                  0.0535       -0.0355      0.0000     0.0535
+                       mtype*mlevel*nsize            0.0563       -0.0338      0.0000     0.0574
+                       msize*mlevel*nsize            0.0126       -0.0595      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0110       -0.0604      0.0000     0.0000
+
+                    Source                          DF  Type III SS  Mean Square   F Value    Pr > F
+                    ------------------------  --------  -----------  -----------  --------  --------
+                    mtype                            1   0.00141720   0.00141720      6.36    0.0150
+                    msize                            1   0.00015497   0.00015497      0.70    0.4083
+                    mtype*msize                      1   0.00003894   0.00003894      0.17    0.6777
+                    mlevel                           2   0.04820335   0.02410167    108.23    <.0001
+                    mtype*mlevel                     2   0.00025570   0.00012785      0.57    0.5670
+                    msize*mlevel                     2   0.00014681   0.00007341      0.33    0.7208
+                    mtype*msize*mlevel               2   0.00022068   0.00011034      0.50    0.6124
+                    nsize                            3   0.00006117   0.00002039      0.09    0.9643
+                    mtype*nsize                      3   0.00012647   0.00004216      0.19    0.9032
+                    msize*nsize                      3   0.00052729   0.00017576      0.79    0.5059
+                    mtype*msize*nsize                3   0.00103024   0.00034341      1.54    0.2157
+                    mlevel*nsize                     6   0.00060419   0.00010070      0.45    0.8398
+                    mtype*mlevel*nsize               6   0.00063737   0.00010623      0.48    0.8221
+                    msize*mlevel*nsize               6   0.00013629   0.00002271      0.10    0.9958
+                    mtype*msize*mlevel*nsize         6   0.00011898   0.00001983      0.09    0.9971
+
+                                                Noncentrality Parameter                      
+
+                                                                        95% Confidence Limits
+                                                     Min Var                                 
+                                                    Unbiased   Low MSE                       
+                          Source                    Estimate  Estimate                       
+                          ------------------------  --------  --------  ----------  ---------
+                          mtype                         5.10      4.88       0.202       20.6
+                          msize                       -0.333    -0.319        0.00       7.81
+                          mtype*msize                 -0.832    -0.796        0.00       5.42
+                          mlevel                         205       196         124        331
+                          mtype*mlevel                -0.900    -0.861        0.00       7.48
+                          msize*mlevel                 -1.37     -1.31        0.00       5.69
+                          mtype*msize*mlevel           -1.05     -1.00        0.00       6.95
+                          nsize                        -2.74     -2.62        0.00      0.753
+                          mtype*nsize                  -2.46     -2.35        0.00       3.05
+                          msize*nsize                 -0.731    -0.699        0.00       9.28
+                          mtype*msize*nsize             1.43      1.37        0.00       14.4
+                          mlevel*nsize                 -3.40     -3.25        0.00       5.43
+                          mtype*mlevel*nsize           -3.26     -3.12        0.00       5.85
+                          msize*mlevel*nsize           -5.41     -5.18        0.00       0.00
+                          mtype*msize*mlevel*nsize     -5.49     -5.25        0.00       0.00
+
+                                             Total Variation Accounted For                       
+
+                                                                                Conservative
+                                                                            95% Confidence Limits
+                                                 Semipartial   Semipartial                       
+                       Source                     Eta-Square  Omega-Square                       
+                       ------------------------  -----------  ------------  ----------  ---------
+                       mtype                          0.0220        0.0185      0.0000     0.1087
+                       msize                          0.0024       -0.0010      0.0000     0.0567
+                       mtype*msize                    0.0006       -0.0028      0.0000     0.0411
+                       mlevel                         0.7489        0.7394      0.6552     0.8017
+                       mtype*mlevel                   0.0040       -0.0029      0.0000     0.0419
+                       msize*mlevel                   0.0023       -0.0046      0.0000     0.0297
+                       mtype*msize*mlevel             0.0034       -0.0035      0.0000     0.0386
+                       nsize                          0.0010       -0.0094      0.0000     0.0000
+                       mtype*nsize                    0.0020       -0.0084      0.0000     0.0000
+                       msize*nsize                    0.0082       -0.0022      0.0000     0.0404
+                       mtype*msize*nsize              0.0160        0.0056      0.0000     0.0660
+                       mlevel*nsize                   0.0094       -0.0113      0.0000     0.0000
+                       mtype*mlevel*nsize             0.0099       -0.0108      0.0000     0.0000
+                       msize*mlevel*nsize             0.0021       -0.0186      0.0000     0.0000
+                       mtype*msize*mlevel*nsize       0.0018       -0.0188      0.0000     0.0000
+
+                                            Partial Variation Accounted For                     
+
+                                                                           95% Confidence Limits
+                                                    Partial       Partial                       
+                       Source                    Eta-Square  Omega-Square                       
+                       ------------------------  ----------  ------------  ----------  ---------
+                       mtype                         0.1171        0.0529      0.0021     0.1764
+                       msize                         0.0143       -0.0032      0.0000     0.0752
+                       mtype*msize                   0.0036       -0.0087      0.0000     0.0534
+                       mlevel                        0.8185        0.6908      0.5627     0.7750
+                       mtype*mlevel                  0.0234       -0.0090      0.0000     0.0723
+                       msize*mlevel                  0.0135       -0.0142      0.0000     0.0559
+                       mtype*msize*mlevel            0.0202       -0.0106      0.0000     0.0676
+                       nsize                         0.0057       -0.0292      0.0000     0.0078
+                       mtype*nsize                   0.0117       -0.0260      0.0000     0.0308
+                       msize*nsize                   0.0470       -0.0066      0.0000     0.0881
+                       mtype*msize*nsize             0.0879        0.0167      0.0000     0.1307
+                       mlevel*nsize                  0.0535       -0.0355      0.0000     0.0535
+                       mtype*mlevel*nsize            0.0563       -0.0338      0.0000     0.0574
+                       msize*mlevel*nsize            0.0126       -0.0595      0.0000     0.0000
+                       mtype*msize*mlevel*nsize      0.0110       -0.0604      0.0000     0.0000
+
+

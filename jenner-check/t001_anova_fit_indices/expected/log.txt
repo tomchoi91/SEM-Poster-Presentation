@@ -1,0 +1,103 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Sample of codes/final_SAS.csv (2 rows per design cell, 96 rows) inlined so the script is self-contained. */
+5          data a;
+6            length mtype $3 msize $5 mlevel $3;
+7            input mtype $ msize $ mlevel $ nsize chisq rmr srmr gfi agfi rmsea cfi nnfi nfi gamma;
+8            datalines;
+105        ;
+106        run;
+NOTE: DATA WORK.A
+
+NOTE: Processing inline DATALINES (96 lines)
+
+NOTE: The data set WORK.A has 96 observations and 14 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+107
+108        /* Conduct ANOVA and compute measures of effect size */
+109        PROC GLM DATA=a;
+110        CLASS mtype msize mlevel nsize;
+111        MODEL chisq = mtype|msize|mlevel|nsize /effectsize;
+112        run;
+113
+114        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+115        CLASS mtype msize mlevel nsize;
+116        MODEL rmr = mtype|msize|mlevel|nsize /effectsize;
+117        run;
+118
+119        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+120        CLASS mtype msize mlevel nsize;
+121        MODEL srmr = mtype|msize|mlevel|nsize /effectsize;
+122        run;
+123
+124        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+125        CLASS mtype msize mlevel nsize;
+126        MODEL gfi = mtype|msize|mlevel|nsize /effectsize;
+127        run;
+128
+129        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+130        CLASS mtype msize mlevel nsize;
+131        MODEL agfi = mtype|msize|mlevel|nsize /effectsize;
+132        run;
+133
+134        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+135        CLASS mtype msize mlevel nsize;
+136        MODEL rmsea = mtype|msize|mlevel|nsize /effectsize;
+137        run;
+138
+139        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+140        CLASS mtype msize mlevel nsize;
+141        MODEL cfi = mtype|msize|mlevel|nsize /effectsize;
+142        run;
+143
+144        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+145        CLASS mtype msize mlevel nsize;
+146        MODEL nfi = mtype|msize|mlevel|nsize /effectsize;
+147        run;
+148
+149        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+150        CLASS mtype msize mlevel nsize;
+151        MODEL nnfi = mtype|msize|mlevel|nsize /effectsize;
+152        run;
+153
+154        PROC GLM DATA=a;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+155        CLASS mtype msize mlevel nsize;
+156        MODEL gamma = mtype|msize|mlevel|nsize /effectsize;
+157        run;
+158        quit;
+NOTE: PROC GLM data=WORK.A
+
+NOTE: PROC GLM statement used.
+159        quit;
+
